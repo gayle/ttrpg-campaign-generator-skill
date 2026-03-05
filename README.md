@@ -12,9 +12,9 @@ A skill for Claude Desktop that generates creative and unique tabletop RPG campa
 ### From Release (Recommended)
 
 1. Download the latest `ttrpg-campaign-generator.zip` from [Releases](https://github.com/guyroyse/ttrpg-campaign-generator-skill/releases)
-2. In Claude Desktop, go to **Settings > Capabilities**
-3. Enable the **Skills** toggle
-4. Upload or extract the zip file
+2. In Claude Desktop, go to **Customize > Skills**
+3. Cick **+** icon
+4. Choose **Upload a skill** and upload the zip file
 
 ### From Source
 
