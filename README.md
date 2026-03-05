@@ -13,10 +13,11 @@ A skill for Claude Desktop that generates creative and unique tabletop RPG campa
 
 1. Download the latest `ttrpg-campaign-generator.zip` from [Releases](https://github.com/guyroyse/ttrpg-campaign-generator-skill/releases)
 2. In Claude Desktop, go to **Customize > Skills**
-3. Cick **+** icon
-4. Choose **Upload a skill** and upload the zip file
+3. Cick the **+** icon
+4. Choose **Upload a skill** 
+5. Upload the zip file
 
-### From Source
+### From Source (this feature has been removed in newer versions of Claude Desktop circa early 2026)
 
 1. Clone this repository
 2. In Claude Desktop, go to **Settings > Capabilities**
@@ -32,6 +33,13 @@ Just ask Claude for a campaign idea:
 - "I need inspiration for my next campaign"
 
 Claude will run the random generators and create a unique campaign pitch combining all four elements.
+
+_Note: If you run the skill in a chat and get an error where Claude can't read your skill files "because the view tool wasn't available to me in this session," start a new chat from the skill, not from the global “New Chat” button._
+
+- In Claude Desktop, go to **Customize > Skills > ttrpg-campaign-generator**
+- Click the ... in the upper right.
+- Choose **Try in Chat** to open a fresh chat tied to the skill.
+
 
 ## Example Output
 
